@@ -14,7 +14,7 @@ class Stack{
      int pop(){
         if(top==-1){
             System.out.println("Stack is Underflow");
-            
+            return;
         }
         int k=stack[top--];
         return k;
